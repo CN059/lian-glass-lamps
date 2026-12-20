@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "lianglasslamps",
+    "name": "Lian Glass Lamps / 琉璃红石灯",
+    "description": "Sixteen colored glass lamps for redstone circuits.",
+    "version": "${version}",
+    "mcversion": "1.12.2",
+    "authorList": ["Sakurine"],
+    "logoFile": "logo.png",
+    "dependencies": []
+  }
+]

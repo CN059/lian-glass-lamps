@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "lianglasslamps",
+  "pattern": [
+    " G ",
+    "GLG",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:stained_glass",
+      "data": 11
+    },
+    "L": {
+      "item": "minecraft:redstone_lamp"
+    }
+  },
+  "result": {
+    "item": "lianglasslamps:glass_lamp",
+    "data": 11,
+    "count": 4
+  }
+}

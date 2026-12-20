@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "color=0": {
+      "model": "lianglasslamps:white_glass_lamp_off"
+    },
+    "color=1": {
+      "model": "lianglasslamps:orange_glass_lamp_off"
+    },
+    "color=2": {
+      "model": "lianglasslamps:magenta_glass_lamp_off"
+    },
+    "color=3": {
+      "model": "lianglasslamps:light_blue_glass_lamp_off"
+    },
+    "color=4": {
+      "model": "lianglasslamps:yellow_glass_lamp_off"
+    },
+    "color=5": {
+      "model": "lianglasslamps:lime_glass_lamp_off"
+    },
+    "color=6": {
+      "model": "lianglasslamps:pink_glass_lamp_off"
+    },
+    "color=7": {
+      "model": "lianglasslamps:gray_glass_lamp_off"
+    },
+    "color=8": {
+      "model": "lianglasslamps:light_gray_glass_lamp_off"
+    },
+    "color=9": {
+      "model": "lianglasslamps:cyan_glass_lamp_off"
+    },
+    "color=10": {
+      "model": "lianglasslamps:purple_glass_lamp_off"
+    },
+    "color=11": {
+      "model": "lianglasslamps:blue_glass_lamp_off"
+    },
+    "color=12": {
+      "model": "lianglasslamps:brown_glass_lamp_off"
+    },
+    "color=13": {
+      "model": "lianglasslamps:green_glass_lamp_off"
+    },
+    "color=14": {
+      "model": "lianglasslamps:red_glass_lamp_off"
+    },
+    "color=15": {
+      "model": "lianglasslamps:black_glass_lamp_off"
+    }
+  }
+}

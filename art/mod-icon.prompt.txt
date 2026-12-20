@@ -1,0 +1,7 @@
+Generation mode: built-in image_gen.imagegen
+Use case: logo-brand
+Transparent background: true
+Saved project asset: src/main/resources/logo.png
+
+Prompt:
+Use case: logo-brand. Asset type: square Minecraft Java Forge mod icon for a mod named Lian Glass Lamps, no text. Create one beautiful original pixel-art voxel icon, isolated on a truly transparent background. Subject: a crisp isometric transparent glass cube, seen from above with two visible sides, containing a smaller genuinely three-dimensional solid glowing cube floating in its center with clear space between core and outer glass. The transparent shell has pale icy-cyan edges, restrained glass reflections and clearly readable thickness. The inner core uses a coherent vibrant cyan-to-violet-to-warm-magenta light palette across its three faces, evocative of sixteen dye colors, not a rainbow stripe. Add a tiny tasteful redstone-red pixel detail near a bottom corner of the glass frame. Authentic lovingly crafted Minecraft voxel/pixel-art style with clean blocky edges, deliberate chunky pixel clusters, readable silhouette and restrained glow, polished game-mod identity. Large central cube occupies approximately 78 percent of the square, plenty of clean transparent margin. No lettering, no numbers, no logos, no watermark, no additional objects, no floor, no backdrop, no UI frame. Do not make six painted flat panels: show a floating solid inner cube inside a separate transparent outer shell. Keep it legible at a 64-pixel thumbnail.
