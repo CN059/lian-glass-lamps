@@ -1,0 +1,40 @@
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net/' }
+        mavenCentral()
+    }
+    dependencies { classpath 'net.minecraftforge.gradle:ForgeGradle:3.0.197' }
+}
+
+apply plugin: 'net.minecraftforge.gradle'
+
+group = 'dev.sakurine.glasslamps'
+version = '1.0.0'
+archivesBaseName = 'lian-glass-lamps-1.12.2'
+sourceCompatibility = targetCompatibility = '1.8'
+
+minecraft {
+    mappings channel: 'stable', version: '39-1.12'
+    runs {
+        client { workingDirectory project.file('run') }
+        server { workingDirectory project.file('run-server') }
+    }
+}
+
+dependencies { minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2864' }
+tasks.withType(JavaCompile) { options.encoding = 'UTF-8' }
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('mcmod.info') { expand(version: project.version) }
+}
+jar {
+    from('LICENSE')
+}
+jar.finalizedBy('reobfJar')
+
+// Forge 1.12.2 needs classes and resources in one directory for development runs.
+sourceSets.each {
+    def outputDirectory = file("$buildDir/sourceSets/${it.name}")
+    it.output.resourcesDir = outputDirectory
+    it.java.outputDir = outputDirectory
+}
