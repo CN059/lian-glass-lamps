@@ -25,6 +25,22 @@
 
 方块行为与 1.12.2 一致：放置时未通电、邻居更新时立即跟随红石信号切换 `lit`、通电亮度 15、断电立刻熄灭、玻璃外壳半透明、精准采集与普通挖掘都保留颜色。
 
+## 旧存档迁移
+
+1.12.2 用数字方块 id 存世界，Mojang 的数据修复器只认注册名，所以升级时这些灯会被丢成空气。先用原版把世界升级到 1.21.11，再用脚本把灯按原坐标/颜色/亮度状态补回去：
+
+```bash
+# 旧存档 = 升级前那份 1.12.2 存档目录（含 level.dat / region）
+python3 tools/restore_112_lamps.py /path/to/old-1.12.2-world
+# -> lamps.csv / setblock.cmds / verify.cmds
+
+# 服务端装好本模组后，逐行执行（RCON / 控制台 / 命令方块均可）
+#   setblock.cmds  : 逐行 setblock
+#   verify.cmds    : 逐行 execute if block，用来验收数量与状态
+```
+
+脚本按 `level.dat → FML/Registries/minecraft:blocks/ids` 把数字 id 映射回颜色，`glass_lamp`/`lit_glass_lamp` 的元数据是颜色，`<color>_glass_lamp` 直接按名字取色。
+
 ## 未移植
 
 **彩色照明**（`ColoredLightRenderer` 等屏幕空间近似）没有随本次移植一起提交。1.12 版本通过 OptiFine 检测 + 固定管线绘制深度副本；1.21 的渲染管线（`RenderPipeline`、Iris 兼容）需要重写整套绘制路径，单独提交更合适。当前版本只有原版照明与通电全亮渲染。
