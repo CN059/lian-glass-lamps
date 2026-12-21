@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "ambientocclusion": true,
+  "textures": {
+    "all": "lianglasslamps:block/lime_glass_lamp_off"
+  }
+}

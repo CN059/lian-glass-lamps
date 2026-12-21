@@ -42,3 +42,7 @@
 `tools/generate_assets.py` 生成 16 色纹理、内核/玻璃壳模型、配方与语言文件。`src/main/resources/logo.png` 是模组列表图标，生成记录位于 `art/`。
 
 `build.sh` 与 `build.cmd` / `build.ps1` 是本机构建入口，调用仓库内的 Gradle Wrapper。JDK、依赖、开发实例和构建产物均排除在 Git 之外。
+
+## Fabric 1.21.11 移植
+
+`fabric-1.21.11/` 是独立 Gradle 工程，不参与 1.12.2 的构建。颜色由 16 个方块表达（`lianglasslamps:<color>_glass_lamp`），亮灭是每个方块上的 `lit` 状态；掉落走战利品表，渲染层在客户端注册，全亮渲染用 `emissiveLighting` 谓词。资源由 `fabric-1.21.11/tools/generate_resources.py` 从本仓库 1.12.2 资源生成，`check_resources.py` 校验引用链。

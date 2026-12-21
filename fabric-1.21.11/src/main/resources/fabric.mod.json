@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "lianglasslamps",
+  "version": "${version}",
+  "name": "Lian Glass Lamps",
+  "description": "Sixteen colored translucent glass lamps for redstone circuits.",
+  "authors": [
+    "Sakurine"
+  ],
+  "contact": {
+    "homepage": "https://github.com/Yueosa/lian-glass-lamps",
+    "sources": "https://github.com/Yueosa/lian-glass-lamps"
+  },
+  "license": "MIT",
+  "icon": "logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.sakurine.glasslamps.GlassLamps"
+    ],
+    "client": [
+      "dev.sakurine.glasslamps.GlassLampsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

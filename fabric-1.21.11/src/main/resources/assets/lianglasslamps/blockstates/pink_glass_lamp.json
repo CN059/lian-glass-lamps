@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "lianglasslamps:block/pink_glass_lamp_off"
+    },
+    "lit=true": {
+      "model": "lianglasslamps:block/pink_glass_lamp_on"
+    }
+  }
+}

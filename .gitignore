@@ -9,6 +9,7 @@ __pycache__/
 *.py[cod]
 *.jar
 !gradle/wrapper/gradle-wrapper.jar
+!**/gradle/wrapper/gradle-wrapper.jar
 .idea/
 *.iml
 .classpath
